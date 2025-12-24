@@ -77,7 +77,7 @@
    值: sb_secret_MIzY1MOf3vz4MBipP52i8Q_WBz9WFRU
 
    REPLICATE_API_TOKEN
-   值: r8_8cGRbo1r9I4FFinzV6wnhvUz1NJywOR2eNhT5
+   值: YOUR_REPLICATE_TOKEN_HERE
    ```
 
 4. **開始部署**:
